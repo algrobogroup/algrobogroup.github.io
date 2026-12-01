@@ -18,7 +18,7 @@ nav_order: 5
         title="ASPIRE Workshop, 2026"
         class="img-fluid rounded z-depth-1"
       %}
-      <p class="caption">ASPIRE Workshop — November 2026</p>
+      <p class="caption">ASPIRE Workshop at NTU — November 2026</p>
     </div>
     <div class="col-sm-6 mt-3 mt-md-0">
       {% include figure.liquid
@@ -27,7 +27,7 @@ nav_order: 5
         title="ARG Group Retreat, 2026"
         class="img-fluid rounded z-depth-1"
       %}
-      <p class="caption">Group Retreat — November 2026</p>
+      <p class="caption">Group Retreat at Johor Bahru — October 2026</p>
     </div>
     <div class="col-sm-6 mt-3 mt-md-0">
       {% include figure.liquid
@@ -36,7 +36,7 @@ nav_order: 5
         title="ARG Group Dinner, 2026"
         class="img-fluid rounded z-depth-1"
       %}
-      <p class="caption">Group Dinner — March 2026</p>
+      <p class="caption">Group Dinner at Jurong Point — March 2026</p>
     </div>
   </div>
 
